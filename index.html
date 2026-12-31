@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#ffefd9">
+    <meta name="description" content="按住、揉一揉，再松开。随时捏一只会咔嚓作响的脆皮捏捏。">
+    <link rel="canonical" href="https://13061195187-sketch.github.io/nienie/">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="捏捏日和 · 脆皮捏捏">
+    <meta property="og:description" content="按住听脆响，松手会回弹。试试爆浆鸭蛋、草莓猫爪和会拉丝的芝士披萨，42 款捏捏等你来玩。">
+    <meta property="og:url" content="https://13061195187-sketch.github.io/nienie/">
+    <meta property="og:image" content="https://13061195187-sketch.github.io/nienie/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="捏捏日和的草莓猫爪、爆浆鸭蛋与小猪包">
+    <meta name="twitter:card" content="summary_large_image">
+    <title>捏捏日和 · 脆皮捏捏</title>
+    <link rel="icon" href="./icons/cat.svg">
+    <link rel="apple-touch-icon" href="./icons/apple.png">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="preload" href="./toys/paw.webp" as="image">
+    <link rel="preload" href="./fonts/maru.woff2" as="font" type="font/woff2" crossorigin>
+    <script type="module" crossorigin src="./assets/index-D5gFCn7K.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bj0Jm2I5.css">
+  </head>
+  <body>
+    <div class="sun" aria-hidden="true"><div class="leaf"></div><div class="leaf right"></div></div>
+    <div id="app">
+      <header>
+        <div class="brand">
+          <img width="64" height="54" src="./icons/cat.svg" alt="">
+          <div aria-label="捏捏日和"><span>捏</span><span>捏</span><span>日</span><span>和</span></div>
+          <svg viewBox="0 0 23 26" aria-hidden="true"><path d="M5 12 10 3m1.5 15 8-4" stroke-width="4.5" fill="none" stroke="#f8a558" stroke-linecap="round"/></svg>
+        </div>
+        <nav aria-label="偏好">
+          <button class="round" id="sound" aria-label="声音" aria-pressed="true" data-icon="sound"></button>
+          <button class="round" id="haptic" aria-label="震动" aria-pressed="true" data-icon="haptic"></button>
+          <button class="round" id="settings" aria-label="设置" aria-haspopup="dialog" data-icon="settings"></button>
+        </nav>
+      </header>
+      <main>
+        <section class="intro" aria-live="polite" aria-atomic="true">
+          <div class="title">
+            <svg class="ray" viewBox="0 0 32 37" aria-hidden="true"><path d="m20 5 5 10M6 14l11 7M4 30l9-1" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+            <h1 id="name">草莓猫爪</h1>
+            <svg class="ray" viewBox="0 0 32 37" aria-hidden="true"><path d="m20 5 5 10M6 14l11 7M4 30l9-1" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/></svg>
+          </div>
+          <div class="texture"><span data-icon="wave"></span><span id="texture">脆皮咔嚓 · 软糯回弹</span></div>
+        </section>
+        <div class="stage">
+          <div class="stage-in">
+            <div class="ornaments" aria-hidden="true">
+              <svg class="stars one" viewBox="0 0 70 68"><path d="M24 9c-1 17-4 22-18 26-4 1-4 4 0 5 12 3 16 8 18 22 1 4 4 4 5 0 2-14 6-19 17-22 4-1 4-4 0-5-12-4-16-9-17-26-1-4-4-4-5 0Z"/><path d="M52 2c-1 7-3 10-9 12-2 1-2 3 0 3 6 1 8 5 9 12q1 3 3 0c1-7 3-10 9-12q4-1 0-3c-6-2-8-5-9-12q-1-3-3 0Z"/></svg>
+              <svg class="stars two" viewBox="0 0 53 62"><path d="M23 6C21 21 17 26 5 29q-6 2 0 5c12 2 16 7 18 22 1 6 4 6 5 0 2-15 6-20 18-22q6-2 0-5C34 26 30 21 28 6q-2-8-5 0Z"/></svg>
+              <svg class="squiggle" viewBox="0 0 66 41"><path d="M4 20C3 7 21 2 28 13c8 14-10 21-10 10C18 6 46-2 61 23" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="4.2"/></svg>
+              <div class="dot d1"></div><div class="dot d2"></div><div class="dot d3"></div>
+            </div>
+            <div class="shadow"></div>
+            <div id="toy" role="button" tabindex="0" aria-label="捏草莓猫爪" aria-describedby="hint">
+              <div class="model"><img id="photo" alt="" draggable="false" src="./toys/paw.webp" fetchpriority="high">
+              <canvas id="body3d"></canvas><canvas id="effects"></canvas></div>
+            </div>
+            <button id="love" aria-label="收藏草莓猫爪" aria-pressed="false" data-icon="heart"></button>
+          </div>
+          <button class="round arrow" id="prev" aria-label="上一个捏捏" data-icon="left"></button>
+          <button class="round arrow" id="next" aria-label="下一个捏捏" data-icon="right"></button>
+        </div>
+        <div class="guidance">
+          <div id="hint"><span data-icon="touch"></span><span id="instruction">按住或拖动，松手回弹</span></div>
+          <div id="active-hint"><span data-icon="paw"></span><span id="feedback"></span></div>
+        </div>
+      </main>
+      <footer>
+        <div class="dock">
+          <div id="strip" role="group" aria-label="快速切换捏捏"></div>
+          <div class="divider"></div>
+          <button id="all" aria-haspopup="dialog" aria-label="全部捏捏"><span data-icon="grid"></span><span>全部捏捏</span></button>
+        </div>
+      </footer>
+      <button id="leave" hidden class="round" data-icon="close" aria-label="退出专注模式"></button>
+    </div>
+
+    <dialog id="library" aria-labelledby="library-title">
+      <div class="sheet-head">
+        <h2 id="library-title">全部捏捏</h2>
+        <button id="shuffle"><span data-icon="shuffle"></span>随机一个</button>
+        <button class="close" data-icon="close" aria-label="关闭" autofocus></button>
+      </div>
+      <div id="filters" role="group" aria-label="品种分类"></div>
+      <div class="library-scroll">
+        <div id="collection"></div>
+        <div id="empty" hidden><span data-icon="heart"></span>还没有收藏<br>点小爱心，把喜欢的捏捏留在这里</div>
+      </div>
+    </dialog>
+    <dialog id="prefs" aria-labelledby="prefs-title">
+      <div class="sheet-head">
+        <h2 id="prefs-title">捏捏设置</h2>
+        <button class="close" data-icon="close" aria-label="关闭" autofocus></button>
+      </div>
+      <div class="preference-list">
+        <div class="stats"><span data-icon="paw"></span>今天捏了 <b id="today">0</b> 次</div>
+        <label for="volume"><span data-icon="sound"></span>音效音量 <output id="percent" for="volume"></output></label>
+        <input id="volume" type="range" min="0" max="100" step="1" value="70">
+        <label for="buzz"><span data-icon="haptic"></span>震动反馈 <button class="switch" id="buzz" role="switch" aria-label="震动反馈" aria-checked="true"></button></label>
+        <div id="length" role="group" aria-label="震动时长" hidden>
+          <button data-length="short">短促</button><button data-length="regular">标准</button><button data-length="long">绵长</button>
+        </div>
+        <p id="haptic-note"></p>
+        <label for="gentle"><span data-icon="wave"></span>减少动效 <button class="switch" id="gentle" role="switch" aria-label="减少动效" aria-checked="false"></button></label>
+        <p>减少飘动和飞溅，保留按压和回弹。</p>
+        <button id="focus"><span data-icon="screen"></span>进入专注模式</button>
+        <p class="tips">轻点听脆响，双指可以一起捏。<br>选中爆浆款，按住不放，试试会冒出什么。</p>
+      </div>
+    </dialog>
+    <div id="notice" role="status" aria-live="polite"></div>
+  </body>
+</html>
