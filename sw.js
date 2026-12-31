@@ -1,7 +1,7 @@
 // Cache only our self-contained page, never authentication pages or unrelated requests.
 const root = self.registration.scope
 const prefix = 'nienie-' + root + '-'
-const revision = '48006e2b0df036'
+const revision = 'a4a54cb34862f3'
 const version = prefix + revision
 const url = new URL('offline.html', root).href
 const folder = new URL('toys/', root).href
